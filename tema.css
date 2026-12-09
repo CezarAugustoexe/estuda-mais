@@ -46,3 +46,15 @@
 :root[data-theme="escuro"] .plus{color:#a4d8b3}
 :root[data-theme="escuro"] .planned{background:#355848;color:#e0f3e3}
 :root[data-theme="escuro"] footer{border-color:#38574a;color:#b7cdbd}
+
+/* Small reactions that complement scrolling without hiding the page. */
+@media (prefers-reduced-motion: no-preference) {
+  .paths summary .path-icon, .resource-card .resource-icon, .summary-card .summary-icon {
+    transition: transform .25s cubic-bezier(.2,.7,.25,1);
+  }
+  .paths summary:hover .path-icon, .paths summary:focus-visible .path-icon,
+  .resource-card:hover .resource-icon, .summary-card:hover .summary-icon {
+    transform: translateY(-3px) rotate(-5deg);
+  }
+  .paths details[open] .path-copy { animation: estuda-appear .32s ease-out both; }
+}
