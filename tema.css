@@ -40,3 +40,9 @@
 :root[data-theme="escuro"] .band span{background:#355a48!important;color:#eef8ef!important}
 :root[data-theme="escuro"] .mock-head{color:#b7cdbd!important}
 :root[data-theme="escuro"] .tabs [aria-selected="true"]{background:#8bc5a0!important;color:#10291c!important}
+
+:root[data-theme="escuro"] .paths details{background:#1a3229;border-color:#38574a;box-shadow:0 12px 32px #07140e30}
+:root[data-theme="escuro"] .paths summary small,:root[data-theme="escuro"] .path-copy{color:#b7cdbd}
+:root[data-theme="escuro"] .plus{color:#a4d8b3}
+:root[data-theme="escuro"] .planned{background:#355848;color:#e0f3e3}
+:root[data-theme="escuro"] footer{border-color:#38574a;color:#b7cdbd}
