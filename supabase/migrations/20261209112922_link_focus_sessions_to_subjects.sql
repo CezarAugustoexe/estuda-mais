@@ -1,0 +1,1 @@
+alter table public.focus_sessions add column subject_id uuid; alter table public.focus_sessions add constraint focus_sessions_subject_owner_fk foreign key (subject_id, user_id) references public.study_subjects(id, user_id) on delete set null (subject_id); create index focus_sessions_subject_idx on public.focus_sessions (subject_id);
