@@ -1,0 +1,15 @@
+create table public.study_subjects (id uuid primary key default gen_random_uuid(), user_id uuid not null default auth.uid() references auth.users(id) on delete cascade, name text not null check (char_length(trim(name)) between 1 and 80), created_at timestamptz not null default now());
+create table public.study_goals (id uuid primary key default gen_random_uuid(), user_id uuid not null default auth.uid() references auth.users(id) on delete cascade, title text not null check (char_length(trim(title)) between 1 and 160), due_date date, done boolean not null default false, created_at timestamptz not null default now());
+alter table public.study_subjects enable row level security;
+alter table public.study_goals enable row level security;
+grant select,insert,update,delete on public.study_subjects, public.study_goals to authenticated;
+create policy subjects_select on public.study_subjects for select to authenticated using ((select auth.uid())=user_id);
+create policy subjects_insert on public.study_subjects for insert to authenticated with check ((select auth.uid())=user_id);
+create policy subjects_update on public.study_subjects for update to authenticated using ((select auth.uid())=user_id) with check ((select auth.uid())=user_id);
+create policy subjects_delete on public.study_subjects for delete to authenticated using ((select auth.uid())=user_id);
+create policy goals_select on public.study_goals for select to authenticated using ((select auth.uid())=user_id);
+create policy goals_insert on public.study_goals for insert to authenticated with check ((select auth.uid())=user_id);
+create policy goals_update on public.study_goals for update to authenticated using ((select auth.uid())=user_id) with check ((select auth.uid())=user_id);
+create policy goals_delete on public.study_goals for delete to authenticated using ((select auth.uid())=user_id);
+create index study_subjects_user_idx on public.study_subjects(user_id);
+create index study_goals_user_idx on public.study_goals(user_id);
