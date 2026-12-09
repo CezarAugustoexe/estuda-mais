@@ -58,3 +58,20 @@
   }
   .paths details[open] .path-copy { animation: estuda-appear .32s ease-out both; }
 }
+
+/* Navegação suave entre as seções da página inicial. */
+@media (prefers-reduced-motion: no-preference) {
+  html:has(.hero) { scroll-behavior: smooth; }
+}
+.hero .actions a[href="#ideia"] {
+  display: inline-flex; align-items: center; justify-content: center;
+  min-height: 48px; padding: 11px 20px; border: 1px solid #7ca99b;
+  border-radius: 12px; color: #245b4f; font-weight: 700; text-decoration: none;
+  transition: background .2s ease, border-color .2s ease, transform .2s ease;
+}
+.hero .actions a[href="#ideia"]:hover { background: #e4f2eb; border-color: #3c806c; }
+.hero .actions a[href="#ideia"]:focus-visible { outline: 3px solid #53a98c; outline-offset: 3px; }
+:root[data-theme="escuro"] .hero .actions a[href="#ideia"] { color: #e4f3e6; border-color: #85b49a; }
+:root[data-theme="escuro"] .hero .actions a[href="#ideia"]:hover { background: #254536; border-color: #b5dec2; }
+@media (max-width: 420px) { .hero .actions { flex-wrap: wrap; gap: 12px; } }
+@media (prefers-reduced-motion: reduce) { .hero .actions a[href="#ideia"] { transition: none; } }
