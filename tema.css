@@ -6,13 +6,13 @@
 /* Deep forest surfaces echo the original greens; warm accents retain a welcoming feel. */
 :root[data-theme="escuro"]{color-scheme:dark}
 :root[data-theme="escuro"] body{background:#10201c!important;color:#e8f1e9!important}
-:root[data-theme="escuro"] :is(header,.side){background:#152a24!important;border-color:#345044!important;color:#e5f0e7}
+:root[data-theme="escuro"] .side{background:#152a24!important;border-color:#345044!important;color:#e5f0e7}
 :root[data-theme="escuro"] :is(.brand,.logo){color:#bce6cb!important}
 :root[data-theme="escuro"] :is(.nav,.nav-item){color:#b5cfc0!important}
 :root[data-theme="escuro"] :is(.nav,.nav-item):hover,:root[data-theme="escuro"] :is(.nav.active,.nav-item.active){background:#284b3b!important;color:#e7f7ea!important}
 :root[data-theme="escuro"] :is(.note,.side-note,.notice){background:#1e392e!important;color:#c6d9ca!important;border-color:#385649!important}
-:root[data-theme="escuro"] :is(.panel,.card,.searchbox,.result,.empty,.saved-panel,.saved-item,.home-panel,.resource-card,.timer-card,.focus-panel,.edit-dialog,.calendar,.mock,.start,.entry){background:#1a3229!important;color:#e6f2e8!important;border-color:#38574a!important;box-shadow:0 12px 35px #07140e30!important}
-:root[data-theme="escuro"] :is(.welcome,.visual,.band,.proposta){background:#284237!important;color:#edf5ea!important;border-color:#456453!important}
+:root[data-theme="escuro"] :is(.panel,.card,.searchbox,.result,.empty,.saved-panel,.saved-item,.home-panel,.resource-card,.timer-card,.focus-panel,.edit-dialog,.calendar,.mock,.entry){background:#1a3229!important;color:#e6f2e8!important;border-color:#38574a!important;box-shadow:0 12px 35px #07140e30!important}
+:root[data-theme="escuro"] :is(.welcome,.visual,.proposta){background:#284237!important;color:#edf5ea!important;border-color:#456453!important}
 :root[data-theme="escuro"] :is(.summary-card,.planning-summary>div,.path,.item.subject-card,.item.goal-card,.focus-history,.progress-summary,.summary-note,.upcoming,.row,.task-stats>div){background:#213d30!important;color:#e6f2e8!important;border-color:#3b5d4c!important}
 :root[data-theme="escuro"] :is(h1,h2,h3,h4,strong,.itembody,.clock,.summary-card strong,.planning-summary strong,.welcome-copy,.panel-top,.resource-card,.hero h1){color:#eef7ec!important}
 :root[data-theme="escuro"] :is(p,.intro,.crumb,.footer,.hint,.meta,.status,.small,.summary-label,.timer-label,.timer-status,.timer-info,.summary-note,.saved-status,.dialog-kicker,.label,.nav-label,.text-button,.back,.language,.filter-bar label,.welcome-tag){color:#b7cdbd!important}
