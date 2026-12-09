@@ -1,0 +1,42 @@
+/* A choice that lives beside navigation, on both desktop and mobile. */
+.theme-toggle{appearance:none;display:inline-flex;align-items:center;justify-content:center;gap:8px;width:max-content;max-width:100%;min-height:42px;padding:8px 13px;border:1px solid #d7e6dc;border-radius:12px;background:#fffdfa;color:#315f50;font:700 13px/1.2 system-ui,sans-serif;cursor:pointer;white-space:nowrap;box-shadow:0 3px 12px #1e473809;transition:transform .2s ease,background .2s,color .2s,border-color .2s}
+.theme-toggle:hover{transform:translateY(-2px);background:#edf7ef}.theme-toggle:focus-visible{outline:3px solid #53a98c;outline-offset:3px}.theme-icon{font-size:19px;line-height:1}.side>.theme-toggle{margin:0 8px}.theme-access{margin-bottom:18px}.theme-access .theme-toggle{margin-left:auto}.theme-access{display:flex}
+@media(max-width:900px){.side>.theme-toggle{margin-left:auto;margin-right:0}.side nav{order:3}.side>.brand{order:1}.side>.theme-toggle{order:2}}
+@media(max-width:480px){header .theme-toggle{padding:8px;min-width:42px}header .theme-toggle .theme-label{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}}
+/* Deep forest surfaces echo the original greens; warm accents retain a welcoming feel. */
+:root[data-theme="escuro"]{color-scheme:dark}
+:root[data-theme="escuro"] body{background:#10201c!important;color:#e8f1e9!important}
+:root[data-theme="escuro"] :is(header,.side){background:#152a24!important;border-color:#345044!important;color:#e5f0e7}
+:root[data-theme="escuro"] :is(.brand,.logo){color:#bce6cb!important}
+:root[data-theme="escuro"] :is(.nav,.nav-item){color:#b5cfc0!important}
+:root[data-theme="escuro"] :is(.nav,.nav-item):hover,:root[data-theme="escuro"] :is(.nav.active,.nav-item.active){background:#284b3b!important;color:#e7f7ea!important}
+:root[data-theme="escuro"] :is(.note,.side-note,.notice){background:#1e392e!important;color:#c6d9ca!important;border-color:#385649!important}
+:root[data-theme="escuro"] :is(.panel,.card,.searchbox,.result,.empty,.saved-panel,.saved-item,.home-panel,.resource-card,.timer-card,.focus-panel,.edit-dialog,.calendar,.mock,.start,.entry){background:#1a3229!important;color:#e6f2e8!important;border-color:#38574a!important;box-shadow:0 12px 35px #07140e30!important}
+:root[data-theme="escuro"] :is(.welcome,.visual,.band,.proposta){background:#284237!important;color:#edf5ea!important;border-color:#456453!important}
+:root[data-theme="escuro"] :is(.summary-card,.planning-summary>div,.path,.item.subject-card,.item.goal-card,.focus-history,.progress-summary,.summary-note,.upcoming,.row,.task-stats>div){background:#213d30!important;color:#e6f2e8!important;border-color:#3b5d4c!important}
+:root[data-theme="escuro"] :is(h1,h2,h3,h4,strong,.itembody,.clock,.summary-card strong,.planning-summary strong,.welcome-copy,.panel-top,.resource-card,.hero h1){color:#eef7ec!important}
+:root[data-theme="escuro"] :is(p,.intro,.crumb,.footer,.hint,.meta,.status,.small,.summary-label,.timer-label,.timer-status,.timer-info,.summary-note,.saved-status,.dialog-kicker,.label,.nav-label,.text-button,.back,.language,.filter-bar label,.welcome-tag){color:#b7cdbd!important}
+:root[data-theme="escuro"] :is(.eyebrow,.section-kicker,.section-link,.focus-link,.resource-card a,.result a,.saved-item a,.area-search,.quiet-action){color:#a4d8b3!important}
+:root[data-theme="escuro"] :is(input:not([type="checkbox"]),select,textarea){background:#10251d!important;color:#edf7ed!important;border-color:#527563!important}
+:root[data-theme="escuro"] :is(input,textarea)::placeholder{color:#a3b9a9!important;opacity:1}
+:root[data-theme="escuro"] :is(.secondary,.item-actions button,.saved-remove,.logout,.dialog-close,.calendar-grid button,.tabs button){background:#294a3b!important;color:#e3f3e7!important;border-color:#496c58!important}
+:root[data-theme="escuro"] :is(.button,.primary,.main-action,.form-row button,.panel button[type="submit"],.controls button:not(.secondary)){background:#6aab83!important;color:#10291c!important}
+:root[data-theme="escuro"] :is(.chip,.subject-avatar,.summary-icon,.resource-icon,.path-icon,.status-badge,.priority-badge){background:#355848!important;color:#e0f3e3!important}
+:root[data-theme="escuro"] :is(.feedback,.edit-error,.msg){color:#ffbda9!important}
+:root[data-theme="escuro"] .theme-toggle{background:#254536;color:#ecf8ed;border-color:#527461}
+:root[data-theme="escuro"] .theme-toggle:hover{background:#345a45}
+/* Motion marks entry and direct interaction, never delays content or controls. */
+@media(prefers-reduced-motion:no-preference){
+ @keyframes estuda-appear{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}
+ @keyframes estuda-float{0%,100%{transform:translateY(0)}50%{transform:translateY(-7px)}}
+ :is(.hero,.welcome,.timer-card,.searchbox,.planning-summary,.home-grid,.resource-grid,.two,.start,.features){animation:estuda-appear .5s ease-out both}
+ :is(.mock,.welcome-art){animation:estuda-float 6s ease-in-out infinite}
+ :is(.resource-card,.summary-card,.path,.item.subject-card,.item.goal-card,.result,.saved-item){transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease}
+ :is(.resource-card,.summary-card,.path,.item.subject-card,.item.goal-card,.result,.saved-item):hover{transform:translateY(-3px);box-shadow:0 12px 25px #214b3317}
+ :is(button,.button,.main-action):active{transform:scale(.98)}
+}
+/* Keep accents, badges, and selected tabs legible on dark surfaces. */
+:root[data-theme="escuro"] .hero h1 span{color:#87d1ac!important}
+:root[data-theme="escuro"] .band span{background:#355a48!important;color:#eef8ef!important}
+:root[data-theme="escuro"] .mock-head{color:#b7cdbd!important}
+:root[data-theme="escuro"] .tabs [aria-selected="true"]{background:#8bc5a0!important;color:#10291c!important}
