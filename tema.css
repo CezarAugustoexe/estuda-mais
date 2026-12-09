@@ -35,3 +35,8 @@
  :is(.resource-card,.summary-card,.path,.item.subject-card,.item.goal-card,.result,.saved-item):hover{transform:translateY(-3px);box-shadow:0 12px 25px #214b3317}
  :is(button,.button,.main-action):active{transform:scale(.98)}
 }
+/* Keep accents, badges, and selected tabs legible on dark surfaces. */
+:root[data-theme="escuro"] .hero h1 span{color:#87d1ac!important}
+:root[data-theme="escuro"] .band span{background:#355a48!important;color:#eef8ef!important}
+:root[data-theme="escuro"] .mock-head{color:#b7cdbd!important}
+:root[data-theme="escuro"] .tabs [aria-selected="true"]{background:#8bc5a0!important;color:#10291c!important}
